@@ -1,0 +1,11 @@
+# marshall-hq local ignores (c18378)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.ruff_cache/
